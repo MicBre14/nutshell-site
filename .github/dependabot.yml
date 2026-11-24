@@ -1,0 +1,14 @@
+# Dependabot (owner, 2026-11-24). Packages: security updates only, no routine version-bump PRs
+# (open-pull-requests-limit 0 stops version updates, not security updates). For the security PRs
+# turn on Settings > Advanced Security > Dependabot alerts and Dependabot security updates.
+# GitHub Actions: one grouped PR a month, to keep the pinned versions current.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns:
+          - "*"
