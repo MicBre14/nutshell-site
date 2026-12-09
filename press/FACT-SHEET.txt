@@ -49,7 +49,7 @@ FEATURES
 IN THIS KIT
 icon-1024.png, logo-transparent.png, feature-graphic.png (1024 x 500),
 screenshots/ (store screenshots with captions), screenshots-raw/ (1080 x 2220, no captions),
-nutshell-promo-1920x1080.mp4 and nutshell-promo-1080x1920.mp4 (26 s, with music).
+nutshell-promo-1920x1080.mp4 and nutshell-promo-1080x1920.mp4 (27 s, with music).
 All images and videos may be used freely in coverage of Nutshell.
 
 Review codes: email support@crossbearing.se for a free Golden Nut code.
