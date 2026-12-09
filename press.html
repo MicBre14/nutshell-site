@@ -4,12 +4,16 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Nutshell press kit</title>
-    <meta name="description" content="Press kit for Nutshell by pejlar: facts, story, screenshots, logo, trailer and contact. 30 puzzle and arcade games in one app, no ads, ever." />
+    <meta name="description" content="Press kit for Nutshell by Crossbearing: facts, story, screenshots, logo, trailer and contact. 33 puzzle and arcade games in one app, no ads, ever." />
     <meta property="og:title" content="Nutshell press kit" />
-    <meta property="og:description" content="Facts, screenshots, logo and trailer for Nutshell – 30 puzzle and arcade games, no ads, ever." />
+    <meta property="og:description" content="Facts, screenshots, logo and trailer for Nutshell – 33 puzzle and arcade games, no ads, ever." />
     <meta property="og:image" content="press/feature-graphic.png" />
     <link rel="icon" href="icon-512.png" />
     <style>
+      @font-face { font-family: Fredoka; src: url(fonts/fredoka-latin-600-normal.woff2) format('woff2'); font-weight: 600; font-display: swap; }
+      @font-face { font-family: Figtree; src: url(fonts/figtree-latin-400-normal.woff2) format('woff2'); font-weight: 400; font-display: swap; }
+      @font-face { font-family: Figtree; src: url(fonts/figtree-latin-600-normal.woff2) format('woff2'); font-weight: 600; font-display: swap; }
+      @font-face { font-family: Figtree; src: url(fonts/figtree-latin-700-normal.woff2) format('woff2'); font-weight: 700; font-display: swap; }
       :root {
         color-scheme: light dark;
         --bg: #f4f6fa;
@@ -41,7 +45,7 @@
         margin: 0;
         background: var(--bg);
         color: var(--text);
-        font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        font: 17px/1.6 Figtree, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
       }
       a { color: var(--accent); }
       .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
@@ -124,6 +128,26 @@
 
       footer { padding: 52px 0 56px; text-align: center; color: var(--muted); font-size: 0.95rem; }
       footer nav { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; margin-bottom: 8px; }
+
+      /* ── The app's design (UI redesign): white paper, ink, thin rules, one rounded corner ── */
+      :root { --bg: #ffffff; --card: #ffffff; --text: #121212; --muted: #5e5e5e; --line: #e4e4e4; --accent: #121212; --gold: #e7b54a; --shadow: none; }
+      @media (prefers-color-scheme: dark) {
+        :root { --bg: #121212; --card: #121212; --text: #f2f2f0; --muted: #a8a8a4; --line: #2e2e2e; --accent: #f2f2f0; }
+      }
+      a { text-underline-offset: 3px; }
+      h1, h2, h3 { font-family: Fredoka, Figtree, system-ui, sans-serif; font-weight: 600; letter-spacing: 0 !important; }
+      .hero { background: none; color: var(--text); padding: 28px 0 36px; border-bottom: 1px solid var(--text); }
+      .hero nav a { color: var(--text); }
+      .hero nav img { border-radius: 0 9px 0 0; }
+      .hero p { color: var(--muted); opacity: 1; }
+      .btn { background: var(--text); color: var(--bg); border-radius: 999px; padding: 13px 22px; }
+      .card { border-radius: 0 22px 0 0; }
+      .games li { background: none; }
+      video { border-radius: 0 22px 0 0; }
+      .shots img { border-radius: 0 16px 0 0; border: 1px solid var(--line); background: var(--line); }
+      .art .tile { border-radius: 0 16px 0 0; }
+      blockquote { font-family: Fredoka, Figtree, sans-serif; font-style: normal !important; }
+      footer { border-top: 1px solid var(--line); }
     </style>
   </head>
   <body>
@@ -131,11 +155,11 @@
       <div class="wrap">
         <nav>
           <a href="./"><img src="icon-512.png" alt="" width="36" height="36" />Nutshell</a>
-          <a href="mailto:support@pejlar.se">support@pejlar.se</a>
+          <a href="mailto:support@crossbearing.se">support@crossbearing.se</a>
         </nav>
         <h1>Press kit</h1>
         <p>Everything you need to write about Nutshell: facts, the story, screenshots, logo and trailer. Use anything here freely in coverage of the game.</p>
-        <a class="btn" href="press/nutshell-press-kit.zip" download>⬇ Download everything <small>(zip, 22 MB)</small></a>
+        <a class="btn" href="press/nutshell-press-kit.zip" download>⬇ Download everything <small>(zip, 21 MB)</small></a>
       </div>
     </header>
 
@@ -145,14 +169,14 @@
           <h2 id="facts">Fact sheet</h2>
           <dl class="facts">
             <dt>Game</dt><dd>Nutshell</dd>
-            <dt>Developer</dt><dd>pejlar (Pejlar AB), Sweden</dd>
-            <dt>Platforms</dt><dd>Android – coming soon to Google Play. iPhone &amp; iPad later.</dd>
-            <dt>Price</dt><dd>Free to play, 12 games. The Golden Nut, a one-time purchase, unlocks everything: 49&nbsp;kr / US$4.99 / €4.99</dd>
-            <dt>Games</dt><dd>30 puzzle, card and arcade games</dd>
+            <dt>Developer</dt><dd>Crossbearing (Crossbearing AB), Sweden</dd>
+            <dt>Platforms</dt><dd>Android, iPhone and iPad – coming soon to Google Play and the App Store</dd>
+            <dt>Price</dt><dd>Free to play, 12 games. The Golden Nut, a one-time purchase, unlocks everything: from 49&nbsp;kr / US$4.99 / €4.99 (two bigger thank-you levels unlock the same)</dd>
+            <dt>Games</dt><dd>33 puzzle, card and arcade games</dd>
             <dt>Ads</dt><dd>None, ever</dd>
             <dt>Offline</dt><dd>Yes, no account needed</dd>
             <dt>Language</dt><dd>English</dd>
-            <dt>Contact</dt><dd><a href="mailto:support@pejlar.se">support@pejlar.se</a></dd>
+            <dt>Contact</dt><dd><a href="mailto:support@crossbearing.se">support@crossbearing.se</a></dd>
           </dl>
         </div>
         <div>
@@ -160,13 +184,13 @@
           <blockquote>“I'm tired of games that are more ads than game.”</blockquote>
           <p>
             Nutshell started from that frustration. Many puzzle apps show a video after every level, nag you to buy
-            coins, or ask you to watch an ad to continue. pejlar, a tiny Swedish studio, wanted the opposite: one
+            coins, or ask you to watch an ad to continue. Crossbearing, a small Swedish studio, wanted the opposite: one
             small app with all the games you would normally install one by one – where you just play.
           </p>
           <p>
-            The result is 30 games in one app, from Sudoku, Solitaire and Mahjong to original arcade games like
+            The result is 33 games in one app, from Sudoku, Solitaire and Mahjong to original arcade games like
             Acorn Ascent and Before the Frost. Twelve games are free, with no ads. A single one-time purchase, the
-            Golden Nut, unlocks the other 18 and the two hardest difficulties. No subscription, no coins.
+            Golden Nut, unlocks the other 21 and the two hardest difficulties. No subscription, no coins.
           </p>
         </div>
       </section>
@@ -175,14 +199,14 @@
         <h2 id="desc">Ready-to-use descriptions</h2>
         <div class="card copy">
           <button type="button" data-copy="d1">Copy</button>
-          <p id="d1"><b>Short:</b> Nutshell is 30 puzzle and arcade games in one small app – and no ads, ever.</p>
+          <p id="d1"><b>Short:</b> Nutshell is 33 puzzle and arcade games in one small app – and no ads, ever.</p>
         </div>
         <div class="card copy" style="margin-top: 12px">
           <button type="button" data-copy="d2">Copy</button>
           <p id="d2">
-            Nutshell is 30 puzzle, card and arcade games in one app, made by pejlar, a tiny Swedish studio. It has no
+            Nutshell is 33 puzzle, card and arcade games in one app, made by Crossbearing, a small Swedish studio. It has no
             ads, no account and no chat, and it works offline. Play Sudoku, Solitaire, Nut Mahjong and nine more games
-            for free, with a new daily challenge in each. A single one-time purchase, the Golden Nut, unlocks 18 more
+            for free, with a new daily puzzle in each. A single one-time purchase, the Golden Nut, unlocks 21 more
             games – including the arcade climber Acorn Ascent and the autumn adventure Before the Frost – plus the two
             hardest difficulties.
           </p>
@@ -194,12 +218,12 @@
           <h2 id="features">Features</h2>
           <ul class="tight">
             <li>No ads, no chat, no loot boxes, no energy timers</li>
-            <li>A daily challenge in every free game – in all 30 with the Golden Nut</li>
+            <li>A daily puzzle in every free game – in all 33 with the Golden Nut</li>
             <li>Five difficulties, from 🙂 <i>Easy peasy</i> to 🥜 <i>Are you nuts?!</i></li>
             <li>Endless modes, including an endless climb in Acorn Ascent</li>
             <li>Memory Nuts party mode for up to four players on one phone or tablet</li>
             <li>A grown-up question before the purchase, so nothing is bought by accident</li>
-            <li>Nutshell sends nothing to pejlar – progress stays on the device. <span class="muted">Optional Google Play Games sign-in shares scores with Google. <a href="privacy-policy.html">Privacy policy</a></span></li>
+            <li>Nutshell sends nothing to Crossbearing – progress stays on the device. <span class="muted">Optional Google Play Games or Game Center sign-in shares scores with Google or Apple. <a href="privacy-policy.html">Privacy policy</a></span></li>
           </ul>
         </div>
         <div class="card">
@@ -208,11 +232,12 @@
             <li>Arrows</li><li>Sudoku</li><li>Pixel Picture</li><li>Pipe Link</li><li>Color Sort</li><li>Block Fit</li>
             <li>Tile Match</li><li>Stack Drop</li><li>Double Up</li><li>Nut Smash</li><li>Solitaire</li><li>Nut Mahjong</li>
           </ul>
-          <h3>18 more with the Golden Nut</h3>
+          <h3>21 more with the Golden Nut</h3>
           <ul class="games">
-            <li>Acorn Ascent</li><li>Before the Frost</li><li>Crowns</li><li>Nut Escape</li><li>Minefield</li><li>Nuts &amp; Bolts</li>
-            <li>Bridges</li><li>Bubble Pop</li><li>Squirrel Stash</li><li>Trees &amp; Squirrels</li><li>Happy Squirrels</li><li>Nut Sums</li>
-            <li>Code Nut</li><li>Squirrel Run</li><li>Fence It</li><li>Memory Nuts</li><li>Acorn Flip</li><li>Lanterns</li>
+            <li>Acorn Ascent</li><li>Acorn Flip</li><li>Acorn Rally</li><li>Arrow Cube</li><li>Before the Frost</li><li>Bridges</li>
+            <li>Bubble Pop</li><li>Canopy Glider</li><li>Code Nut</li><li>Crowns</li><li>Fence It</li><li>Happy Squirrels</li>
+            <li>Lanterns</li><li>Memory Nuts</li><li>Minefield</li><li>Nut Escape</li><li>Nut Sums</li><li>Nuts &amp; Bolts</li>
+            <li>Squirrel Run</li><li>Squirrel Stash</li><li>Trees &amp; Squirrels</li>
           </ul>
         </div>
       </section>
@@ -231,7 +256,7 @@
         <h2 id="screens">Screenshots</h2>
         <p class="muted">Tap one for the full-size image (1080×2220, no captions). Store versions with captions are in the zip.</p>
         <div class="shots">
-          <a href="press/screenshots-raw/1-home.png"><img src="shots/home.webp" alt="Home screen" loading="lazy" />Home</a>
+          <a href="press/screenshots-raw/1-home.png"><img src="shots/home.webp" alt="Today: the daily puzzles" loading="lazy" />Today</a>
           <a href="press/screenshots-raw/2-acornascent.png"><img src="shots/acornascent.webp" alt="Acorn Ascent" loading="lazy" />Acorn Ascent</a>
           <a href="press/screenshots-raw/3-wintercoming.png"><img src="shots/wintercoming.webp" alt="Before the Frost" loading="lazy" />Before the Frost</a>
           <a href="press/screenshots-raw/4-sudoku.png"><img src="shots/sudoku.webp" alt="Sudoku" loading="lazy" />Sudoku</a>
@@ -255,7 +280,7 @@
         <div class="card">
           <h2 id="contact">Contact and review codes</h2>
           <p>
-            Writing about Nutshell or making a video? Email <a href="mailto:support@pejlar.se?subject=Nutshell%20review%20code">support@pejlar.se</a>
+            Writing about Nutshell or making a video? Email <a href="mailto:support@crossbearing.se?subject=Nutshell%20review%20code">support@crossbearing.se</a>
             for a free Golden Nut code, so you can try every game. We answer in English or Swedish.
           </p>
           <p class="muted" style="margin: 0">
@@ -270,9 +295,9 @@
       <nav>
         <a href="./">Home</a>
         <a href="privacy-policy.html">Privacy policy</a>
-        <a href="mailto:support@pejlar.se">support@pejlar.se</a>
+        <a href="mailto:support@crossbearing.se">support@crossbearing.se</a>
       </nav>
-      © 2026 Pejlar AB
+      © 2026 Crossbearing AB
     </footer>
     <script>
       for (const b of document.querySelectorAll('[data-copy]')) {
