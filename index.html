@@ -62,6 +62,10 @@
       .pills li { border: 1px solid var(--ink); border-radius: 999px; padding: 7px 16px; font-weight: 700; font-size: 15px; }
       .soon { display: inline-flex; flex-direction: column; margin-top: 26px; padding: 14px 22px; background: var(--ink); color: var(--bg); border-radius: 0 var(--r) 0 0; font-weight: 700; }
       .soon small { font-weight: 500; opacity: 0.75; }
+      .stores { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+      .stores a { display: inline-flex; flex-direction: column; padding: 14px 22px; background: var(--ink); color: var(--bg); border-radius: 0 var(--r) 0 0; font-weight: 700; text-decoration: none; }
+      .stores a small { font-weight: 500; opacity: 0.75; }
+      .stores a:hover, .stores a:focus-visible { opacity: 0.88; }
 
       /* screenshots */
       .shots { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 20px 18px; scrollbar-width: thin; }
@@ -122,7 +126,10 @@
           <li>No account</li>
           <li>One-time purchase</li>
         </ul>
-        <span class="soon">Coming soon to Google Play and the App Store<small>For Android phones, iPhone and iPad</small></span>
+        <div class="stores">
+          <a href="https://play.google.com/store/apps/details?id=se.crossbearing.nutshell"><small>Get it on</small>Google Play</a>
+          <a href="https://apps.apple.com/app/idAPP_STORE_ID"><small>Download on the</small>App Store</a>
+        </div>
       </div>
     </header>
 
