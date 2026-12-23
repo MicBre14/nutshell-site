@@ -65,6 +65,8 @@
       .stores { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
       .stores a { display: inline-flex; flex-direction: column; padding: 14px 22px; background: var(--ink); color: var(--bg); border-radius: 0 var(--r) 0 0; font-weight: 700; text-decoration: none; }
       .stores a small { font-weight: 500; opacity: 0.75; }
+      .stores .later { display: inline-flex; flex-direction: column; padding: 13px 21px; border: 1px solid var(--ink); border-radius: 0 var(--r) 0 0; font-weight: 700; }
+      .stores .later small { font-weight: 500; opacity: 0.75; }
       .stores a:hover, .stores a:focus-visible { opacity: 0.88; }
 
       /* screenshots */
@@ -128,7 +130,7 @@
         </ul>
         <div class="stores">
           <a href="https://play.google.com/store/apps/details?id=se.crossbearing.nutshell"><small>Get it on</small>Google Play</a>
-          <a href="https://apps.apple.com/app/id6843934080"><small>Download on the</small>App Store</a>
+          <span class="later"><small>Coming soon to the</small>App Store</span>
         </div>
       </div>
     </header>
